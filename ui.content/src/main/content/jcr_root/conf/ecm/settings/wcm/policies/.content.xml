@@ -469,7 +469,7 @@
             </ecm-teammember>
             <button jcr:primaryType="nt:unstructured">
                 <policy_1795967933857
-                    jcr:lastModified="{Date}2026-11-29T21:38:47.422+05:30"
+                    jcr:lastModified="{Date}2026-11-29T22:05:03.570+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
                     jcr:title="ECM Button Styles"
@@ -530,6 +530,39 @@
                     </cq:styleGroups>
                 </policy_1795967933857>
             </button>
+            <kr-demo jcr:primaryType="nt:unstructured">
+                <policy_1796227169589
+                    jcr:lastModified="{Date}2026-12-02T21:43:31.951+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="KR Demo – Text Alignment"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="kr-demo-text-alignment"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="kr-demo-align-left"
+                                    cq:styleId="1796227451454"
+                                    cq:styleLabel="Left Alignment "
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="kr-demo-align-center"
+                                    cq:styleId="1796227475295"
+                                    cq:styleLabel="Center Alignment"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="kr-demo-align-right"
+                                    cq:styleId="1796227487872"
+                                    cq:styleLabel="Right Alignment"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1796227169589>
+            </kr-demo>
         </components>
     </ecm>
     <wcm jcr:primaryType="nt:unstructured">
