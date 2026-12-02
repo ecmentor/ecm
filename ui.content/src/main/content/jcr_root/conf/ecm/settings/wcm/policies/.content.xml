@@ -467,6 +467,69 @@
                     </cq:styleGroups>
                 </policy_1790392322541>
             </ecm-teammember>
+            <button jcr:primaryType="nt:unstructured">
+                <policy_1795967933857
+                    jcr:lastModified="{Date}2026-11-29T21:38:47.422+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="ECM Button Styles"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Button Variations"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="btn--primary"
+                                    cq:styleId="1795968340217"
+                                    cq:styleLabel="Primary"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="btn--secondary"
+                                    cq:styleId="1795968372553"
+                                    cq:styleLabel="Secondary"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="btn--outline"
+                                    cq:styleId="1795968386445"
+                                    cq:styleLabel="Outline"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="btn--text"
+                                    cq:styleId="1795968396951"
+                                    cq:styleLabel="Text"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="btn--success"
+                                    cq:styleId="1795968409941"
+                                    cq:styleLabel="Success"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item5
+                                    cq:styleClasses="btn--danger"
+                                    cq:styleId="1795968422927"
+                                    cq:styleLabel="Danger"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item6
+                                    cq:styleClasses="btn--small"
+                                    cq:styleId="1795968437507"
+                                    cq:styleLabel="Small"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item7
+                                    cq:styleClasses="btn--rounded"
+                                    cq:styleId="1795968445331"
+                                    cq:styleLabel="Rounded"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item8
+                                    cq:styleClasses="btn--full-width"
+                                    cq:styleId="1795968458262"
+                                    cq:styleLabel="Full Width"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1795967933857>
+            </button>
         </components>
     </ecm>
     <wcm jcr:primaryType="nt:unstructured">
