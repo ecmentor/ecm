@@ -532,7 +532,7 @@
             </button>
             <kr-demo jcr:primaryType="nt:unstructured">
                 <policy_1796227169589
-                    jcr:lastModified="{Date}2026-12-02T21:43:31.951+05:30"
+                    jcr:lastModified="{Date}2026-12-04T15:52:12.267+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
                     jcr:title="KR Demo – Text Alignment"
@@ -541,6 +541,7 @@
                     <cq:styleGroups jcr:primaryType="nt:unstructured">
                         <item0
                             cq:styleGroupLabel="kr-demo-text-alignment"
+                            cq:styleGroupMultiple="true"
                             jcr:primaryType="nt:unstructured">
                             <cq:styles jcr:primaryType="nt:unstructured">
                                 <item0
@@ -560,6 +561,37 @@
                                     jcr:primaryType="nt:unstructured"/>
                             </cq:styles>
                         </item0>
+                        <item1
+                            cq:styleGroupLabel="kr-demo-text-color"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="kr-demo-text-color-black"
+                                    cq:styleId="1796229964942"
+                                    cq:styleLabel="Black (Default)"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="kr-demo-text-color-red"
+                                    cq:styleId="1796230039406"
+                                    cq:styleLabel="Red"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="kr-demo-text-color-blue"
+                                    cq:styleId="1796230051256"
+                                    cq:styleLabel="Blue"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="kr-demo-text-color-green"
+                                    cq:styleId="1796230064889"
+                                    cq:styleLabel="Green"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="kr-demo-text-color-gray"
+                                    cq:styleId="1796230076102"
+                                    cq:styleLabel="Gray"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item1>
                     </cq:styleGroups>
                 </policy_1796227169589>
             </kr-demo>
