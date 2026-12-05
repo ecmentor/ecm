@@ -1,0 +1,6 @@
+<!-- Main rendering block: Only displays if 'name' has a value -->
+<div data-sly-test="${properties.text}">
+    <h2>Hello, ${properties.text}!</h2>
+</div>
+<!-- Author placeholder: Only displays inside the AEM Authoring Environment when 'text' is empty -->
+<div data-sly-test="${wcmmode.edit && !properties.text}" class="cq-placeholder" data-emptytext="Please configure the Text property."></div>
