@@ -306,10 +306,13 @@
                 </policy_1574694950110>
                 <policy_1574695586800
                     jcr:description="Allows the page components and defines the component mapping (this configures what components should be automatically created when authors drop assets from the content finder to the page editor)."
+                    jcr:lastModified="{Date}2026-12-04T21:12:30.533+05:30"
+                    jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
                     jcr:title="Page Content"
                     sling:resourceType="wcm/core/components/policy/policy"
-                    components="[group:ECM - Content,/apps/ecm/components/form/container]">
+                    components="[group:ECM - Content,/apps/ecm/components/form/container]"
+                    layoutDisabled="false">
                     <jcr:content jcr:primaryType="nt:unstructured"/>
                     <cq:authoring jcr:primaryType="nt:unstructured">
                         <assetToComponentMapping jcr:primaryType="nt:unstructured">
@@ -469,7 +472,7 @@
             </ecm-teammember>
             <button jcr:primaryType="nt:unstructured">
                 <policy_1795967933857
-                    jcr:lastModified="{Date}2026-11-29T21:38:47.422+05:30"
+                    jcr:lastModified="{Date}2026-11-29T22:05:03.570+05:30"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
                     jcr:title="ECM Button Styles"
@@ -530,6 +533,114 @@
                     </cq:styleGroups>
                 </policy_1795967933857>
             </button>
+            <kr-demo jcr:primaryType="nt:unstructured">
+                <policy_1796227169589
+                    jcr:lastModified="{Date}2026-12-04T15:52:12.267+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="KR Demo – Text Alignment"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="kr-demo-text-alignment"
+                            cq:styleGroupMultiple="true"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="kr-demo-align-left"
+                                    cq:styleId="1796227451454"
+                                    cq:styleLabel="Left Alignment "
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="kr-demo-align-center"
+                                    cq:styleId="1796227475295"
+                                    cq:styleLabel="Center Alignment"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="kr-demo-align-right"
+                                    cq:styleId="1796227487872"
+                                    cq:styleLabel="Right Alignment"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                        <item1
+                            cq:styleGroupLabel="kr-demo-text-color"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="kr-demo-text-color-black"
+                                    cq:styleId="1796229964942"
+                                    cq:styleLabel="Black (Default)"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="kr-demo-text-color-red"
+                                    cq:styleId="1796230039406"
+                                    cq:styleLabel="Red"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="kr-demo-text-color-blue"
+                                    cq:styleId="1796230051256"
+                                    cq:styleLabel="Blue"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="kr-demo-text-color-green"
+                                    cq:styleId="1796230064889"
+                                    cq:styleLabel="Green"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="kr-demo-text-color-gray"
+                                    cq:styleId="1796230076102"
+                                    cq:styleLabel="Gray"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item1>
+                    </cq:styleGroups>
+                </policy_1796227169589>
+            </kr-demo>
+            <k-demo-withtemplate jcr:primaryType="nt:unstructured">
+                <policy_1796399200420
+                    jcr:lastModified="{Date}2026-12-04T21:37:52.460+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="kr-demo-template-styles"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Krdemo Title Styles"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="stylea"
+                                    cq:styleId="1796400265747"
+                                    cq:styleLabel="Style A – Primary"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="styleb"
+                                    cq:styleId="1796400396410"
+                                    cq:styleLabel="Style B – Secondary"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="stylec"
+                                    cq:styleId="1796400421101"
+                                    cq:styleLabel="Style C – Highlight"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="styled"
+                                    cq:styleId="1796400434266"
+                                    cq:styleLabel="Style D – Center"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="stylee"
+                                    cq:styleId="1796400448074"
+                                    cq:styleLabel="Style E – Large Text"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1796399200420>
+            </k-demo-withtemplate>
         </components>
     </ecm>
     <wcm jcr:primaryType="nt:unstructured">
