@@ -306,10 +306,13 @@
                 </policy_1574694950110>
                 <policy_1574695586800
                     jcr:description="Allows the page components and defines the component mapping (this configures what components should be automatically created when authors drop assets from the content finder to the page editor)."
+                    jcr:lastModified="{Date}2026-12-04T21:12:30.533+05:30"
+                    jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
                     jcr:title="Page Content"
                     sling:resourceType="wcm/core/components/policy/policy"
-                    components="[group:ECM - Content,/apps/ecm/components/form/container]">
+                    components="[group:ECM - Content,/apps/ecm/components/form/container]"
+                    layoutDisabled="false">
                     <jcr:content jcr:primaryType="nt:unstructured"/>
                     <cq:authoring jcr:primaryType="nt:unstructured">
                         <assetToComponentMapping jcr:primaryType="nt:unstructured">
@@ -595,6 +598,82 @@
                     </cq:styleGroups>
                 </policy_1796227169589>
             </kr-demo>
+            <k-demo-withtemplate jcr:primaryType="nt:unstructured">
+                <policy_1796399200420
+                    jcr:lastModified="{Date}2026-12-04T21:37:52.460+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="kr-demo-template-styles"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Krdemo Title Styles"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="stylea"
+                                    cq:styleId="1796400265747"
+                                    cq:styleLabel="Style A – Primary"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="styleb"
+                                    cq:styleId="1796400396410"
+                                    cq:styleLabel="Style B – Secondary"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="stylec"
+                                    cq:styleId="1796400421101"
+                                    cq:styleLabel="Style C – Highlight"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="styled"
+                                    cq:styleId="1796400434266"
+                                    cq:styleLabel="Style D – Center"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="stylee"
+                                    cq:styleId="1796400448074"
+                                    cq:styleLabel="Style E – Large Text"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1796399200420>
+            </k-demo-withtemplate>
+            <k-demo-sling-model jcr:primaryType="nt:unstructured">
+                <policy_1796713992396
+                    jcr:lastModified="{Date}2026-12-08T12:48:01.894+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Sling model styles"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Content Component Styles"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="page-info"
+                                    cq:styleId="1796714091950"
+                                    cq:styleLabel="Default"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="page-info--primary"
+                                    cq:styleId="1796714251769"
+                                    cq:styleLabel="Primary"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="page-info--secondary"
+                                    cq:styleId="1796714261665"
+                                    cq:styleLabel="Secondary"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1796713992396>
+            </k-demo-sling-model>
         </components>
     </ecm>
     <wcm jcr:primaryType="nt:unstructured">
