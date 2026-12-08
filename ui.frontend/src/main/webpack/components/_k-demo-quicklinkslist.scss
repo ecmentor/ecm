@@ -1,0 +1,67 @@
+
+.k-demo-quicklinkslist {
+    padding: 20px;
+    margin: 20px 0;
+
+    h2 {
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 16px;
+        color: #222;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    li {
+        margin-bottom: 12px;
+    }
+
+    a {
+        color: #2057a5;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+
+        &:hover {
+            color: #003366;
+            text-decoration: underline;
+        }
+    }
+
+    // Horizontal Style
+    &.quicklinks-horizontal {
+        ul {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+    }
+
+    // Card Style
+    &.quicklinks-card {
+        li {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 5px;
+            background: #f2f5f9;
+            border-radius: 6px;
+        }
+    }
+
+    // Compact Style
+    &.quicklinks-compact {
+        padding: 10px;
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        a {
+            font-size: 14px;
+        }
+    }
+}
