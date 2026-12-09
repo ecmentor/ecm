@@ -75,6 +75,10 @@
                                 cq:policy="ecm/components/k-demo-sling-model/policy_1796713992396"
                                 jcr:primaryType="nt:unstructured"
                                 sling:resourceType="wcm/core/components/policies/mapping"/>
+                            <k-demo-quicklinkslist
+                                cq:policy="ecm/components/k-demo-quicklinkslist/policy_1796720431319"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="wcm/core/components/policies/mapping"/>
                         </components>
                     </ecm>
                 </container>

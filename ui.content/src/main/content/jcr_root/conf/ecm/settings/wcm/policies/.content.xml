@@ -674,6 +674,44 @@
                     </cq:styleGroups>
                 </policy_1796713992396>
             </k-demo-sling-model>
+            <k-demo-quicklinkslist jcr:primaryType="nt:unstructured">
+                <policy_1796720431319
+                    jcr:lastModified="{Date}2026-12-08T14:33:32.106+05:30"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="k-demo-quicklinkslist-policy"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Quick Links Styles"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="quicklinks-default"
+                                    cq:styleId="1796720452917"
+                                    cq:styleLabel="Default"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="quicklinks-horizontal"
+                                    cq:styleId="1796720460367"
+                                    cq:styleLabel="Horizontal"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="quicklinks-card"
+                                    cq:styleId="1796720465901"
+                                    cq:styleLabel="Card"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="quicklinks-compact"
+                                    cq:styleId="1796720474694"
+                                    cq:styleLabel="Compact"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1796720431319>
+            </k-demo-quicklinkslist>
         </components>
     </ecm>
     <wcm jcr:primaryType="nt:unstructured">
