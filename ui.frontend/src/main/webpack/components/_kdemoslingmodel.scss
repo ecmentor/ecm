@@ -1,0 +1,16 @@
+.page-info {
+    padding: 20px;
+    margin: 15px 0;
+    background-color: #f5f7fa;
+    border-left: 4px solid #007bff;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+
+    &__text {
+        font-size: 18px;
+        font-weight: 600;
+        color: #333333;
+        margin: 0;
+        word-break: break-word;
+    }
+}
