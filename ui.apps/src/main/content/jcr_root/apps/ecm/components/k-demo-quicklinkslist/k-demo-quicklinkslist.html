@@ -1,0 +1,11 @@
+<sly data-sly-use.model="com.aem.ecm.core.models.KDemoQuickLinksListModel" />
+
+<div class="k-demo-quicklinkslist">
+  <h2>${model.title}</h2>
+
+  <ul data-sly-list.link="${model.links}">
+    <li>
+      <a href="${link.url @ extension='html'}"> ${link.label} </a>
+    </li>
+  </ul>
+</div>
