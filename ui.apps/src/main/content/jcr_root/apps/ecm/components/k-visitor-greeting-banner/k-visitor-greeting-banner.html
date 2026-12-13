@@ -1,0 +1,16 @@
+<sly data-sly-use.banner="${'com.aem.ecm.core.models.KVisitorGreetingBannerModel' @ requestSource='dark'}">
+    <div class="k-visitor-banner">
+        <p class="k-visitor-banner__greeting">
+            ${banner.greeting}
+        </p>
+        <p>Current page: ${banner.currentPageTitle}</p>
+        <p>Containing page: ${banner.containingPagePath} </p>
+        <p>Component resource: ${banner.resourcePath} </p>
+        <p>Request source attribute: ${banner.requestSource} </p>
+    </div>
+</sly>
+
+<!-- Edit mode placeholder: Visible only in Author Edit mode when empty -->
+<sly data-sly-test="${wcmmode.edit && !banner.greeting}">
+    <div class="cq-placeholder" data-emptytext="K Visitor Greeting Banner - Configure"></div>
+</sly>
