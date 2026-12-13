@@ -14,7 +14,7 @@ import org.apache.sling.models.annotations.injectorspecific.ValueMapValue;
         resourceType = "ecm/components/k-visitor-banner",
         defaultInjectionStrategy = DefaultInjectionStrategy.OPTIONAL
 )
-public class kVisitorBannerModel {
+public class KVisitorBannerModel {
 
     @Self
     private SlingHttpServletRequest request;
